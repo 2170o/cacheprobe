@@ -1,0 +1,19 @@
+{
+  "name": "cacheprobe",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Probe HTTP cache headers across a URL list and report freshness lifetimes.",
+  "type": "module",
+  "bin": {
+    "cacheprobe": "./src/cli.ts"
+  },
+  "author": "Hugo Silva",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "check": "node --experimental-strip-types --check src/cli.ts",
+    "test": "node --experimental-strip-types --test test/"
+  }
+}
