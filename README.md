@@ -52,6 +52,13 @@ probed=2 cacheable=2 stale=0 failed=0
 the remaining TTL. `no-store` and `no-cache` collapse the freshness lifetime to
 zero. Validators show up as `etag`, `last-modified`, or both.
 
+## JSON output
+
+`--json` swaps the table for `{ summary, results }`. Each result carries the raw
+`maxAge`, `sMaxAge`, `age`, `freshness`, the validator list, and an `error`
+field that stays null on success, so two runs can be diffed without scraping
+the table.
+
 ## Tests
 
 ```sh
